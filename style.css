@@ -1,0 +1,21 @@
+:root { color-scheme: light dark; --fond: #ffffff; --texte: #1b1f24; --doux: #4d5560; --trait: #d7dce2; --accent: #b3261e; --carte: #f5f7f9; }
+@media (prefers-color-scheme: dark) { :root { --fond: #15181c; --texte: #eef1f4; --doux: #b4bcc6; --trait: #343a42; --accent: #ff8a80; --carte: #1e2227; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 16px/1.6 "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; }
+.haut, main, .bas { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+.haut { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; padding-top: 18px; padding-bottom: 18px; border-bottom: 1px solid var(--trait); }
+.marque { font-weight: 700; color: var(--texte); text-decoration: none; letter-spacing: .02em; }
+a { color: var(--accent); }
+nav a { margin: 0 2px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 28px 0 8px; }
+h2 { font-size: 1.25rem; margin: 28px 0 8px; }
+.meta, .doux { color: var(--doux); }
+.badges { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; padding: 0; list-style: none; }
+.badges li { background: var(--carte); border: 1px solid var(--trait); border-radius: 12px; padding: 14px; }
+.badges strong { display: block; }
+.chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.chiffres div { border: 1px solid var(--trait); border-radius: 12px; padding: 14px; }
+.chiffres b { display: block; font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+.store { display: inline-block; margin-top: 8px; padding: 10px 16px; border: 1px dashed var(--trait); border-radius: 10px; color: var(--doux); }
+.avert { border-left: 4px solid var(--accent); padding: 8px 14px; background: var(--carte); }
+.bas { color: var(--doux); font-size: .9rem; margin-top: 40px; padding-top: 18px; padding-bottom: 30px; border-top: 1px solid var(--trait); }
