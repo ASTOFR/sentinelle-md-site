@@ -14,14 +14,14 @@
 </header>
 <main>
 <h1>Politique de confidentialité</h1>
-<p class="meta">Application : Sentinelle MD (Windows) · Éditeur : Optima Production · Dernière mise à jour : 21 décembre 2026</p>
+<p class="meta">Application : Sentinelle MD (Windows) · Éditeur : Optima Production · Dernière mise à jour : 22 décembre 2026</p>
 
 <section>
 <h2>En bref</h2>
 <ul>
   <li>L'application fonctionne <strong>entièrement hors ligne</strong> : elle n'envoie aucune donnée à Optima Production ni à un tiers.</li>
   <li><strong>Aucun compte</strong>, aucune publicité, aucune mesure d'audience, aucune télémétrie.</li>
-  <li>Vos données restent <strong>sur votre ordinateur</strong>, dans un fichier chiffré.</li>
+  <li>Vos données restent <strong>sur votre ordinateur</strong>, dans des fichiers chiffrés.</li>
 </ul>
 </section>
 
@@ -40,16 +40,28 @@
 <section>
 <h2>Où et comment elles sont gardées</h2>
 <ul>
-  <li>Elles sont enregistrées dans un seul fichier, dans le dossier de données de l'application de votre profil Windows (jamais dans le dossier d'installation).</li>
-  <li>Ce fichier est <strong>chiffré</strong> (AES-256-GCM). La clé est protégée par Windows (DPAPI) pour votre compte : le fichier ne se lit pas depuis un autre compte ou un autre ordinateur.</li>
+  <li>Elles sont enregistrées dans un fichier principal, dans le dossier de données de l'application de votre profil Windows (jamais dans le dossier d'installation). L'application garde aussi une copie de secours de ce fichier, ainsi que des copies automatiques décrites ci-dessous.</li>
+  <li>Le fichier principal, sa copie de secours et les copies automatiques sont <strong>chiffrés</strong> (AES-256-GCM). La clé est protégée par Windows (DPAPI) pour votre compte : ces fichiers ne se lisent pas depuis un autre compte ou un autre ordinateur.</li>
+  <li>Si un fichier de données est abîmé, l'application le met de côté dans le même dossier au lieu de l'effacer.</li>
   <li>Si vous activez la sécurité d'équipe, les codes PIN ne sont jamais gardés en clair (empreinte PBKDF2-SHA256).</li>
   <li>Le petit serveur interne de l'application n'écoute que sur votre propre ordinateur (adresse 127.0.0.1) et refuse toute demande qui ne vient pas de la fenêtre de l'application.</li>
 </ul>
 </section>
 
 <section>
+<h2>Copies automatiques</h2>
+<p>Pour vous éviter de perdre vos données, l'application garde d'elle-même des copies, sans que vous ayez à le demander :</p>
+<ul>
+  <li>une copie avant la première modification de la journée (les <strong>7 dernières</strong> sont gardées) ;</li>
+  <li>une copie avant chaque restauration d'une sauvegarde (les <strong>3 dernières</strong> sont gardées).</li>
+</ul>
+<p>Ces copies, 10 au maximum, sont chiffrées et restent sur votre ordinateur, dans le dossier de données de l'application. Rien n'est envoyé ailleurs.</p>
+<p><strong>Une donnée que vous supprimez peut rester dans ces copies</strong> : une copie automatique n'est retirée que lorsque de plus récentes la remplacent. Pour ne pas attendre, supprimez d'abord la donnée, puis utilisez le bouton « Effacer les copies automatiques » dans Paramètres. Il efface ces copies et remet la copie de secours à l'état actuel. Une nouvelle copie sera gardée à la prochaine modification de vos données.</p>
+</section>
+
+<section>
 <h2>Sauvegardes et exports</h2>
-<p>Vous pouvez exporter une sauvegarde complète ou des fiches en texte. Ces fichiers sont créés seulement à votre demande, dans le dossier Téléchargements de votre ordinateur. La sauvegarde complète peut être protégée par un mot de passe que vous choisissez (AES-256-GCM) : sans ce mot de passe, elle ne peut pas être restaurée, et Optima Production ne peut pas le retrouver. Une sauvegarde exportée sans mot de passe est lisible par toute personne qui y a accès : gardez-la en lieu sûr.</p>
+<p>Vous pouvez exporter une sauvegarde complète ou des fiches en texte. Ces fichiers exportés sont créés seulement à votre demande, dans le dossier Téléchargements de votre ordinateur. La sauvegarde complète peut être protégée par un mot de passe que vous choisissez (AES-256-GCM) : sans ce mot de passe, elle ne peut pas être restaurée, et Optima Production ne peut pas le retrouver. Une sauvegarde exportée sans mot de passe est lisible par toute personne qui y a accès : gardez-la en lieu sûr.</p>
 </section>
 
 <section>
@@ -68,7 +80,7 @@
 
 <section>
 <h2>Durée de conservation et suppression</h2>
-<p>Vos données restent sur votre ordinateur tant que vous les gardez. Vous pouvez supprimer vos camions depuis Paramètres, rubrique « Sauvegarde et restauration ». La désinstallation de l'application par le Microsoft Store supprime son dossier de données. Les fichiers que vous avez exportés restent là où vous les avez enregistrés.</p>
+<p>Vos données restent sur votre ordinateur tant que vous les gardez. Vous pouvez supprimer vos camions depuis Paramètres, rubrique « Sauvegarde et restauration ». Une donnée supprimée peut rester dans les copies gardées par l'application : voir « Copies automatiques » ci-dessus pour les effacer. La désinstallation de l'application par le Microsoft Store supprime son dossier de données. Les fichiers que vous avez exportés restent là où vous les avez enregistrés.</p>
 </section>
 
 <section>
